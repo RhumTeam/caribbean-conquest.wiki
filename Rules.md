@@ -1,1 +1,1 @@
-![](https://github.com/RhumTeam/caribbean-conquest/tree/master/Rules/rules-1)
+![](https://github.com/RhumTeam/caribbean-conquest/blob/master/Rules/rules-1.png)
