@@ -23,9 +23,9 @@
 
 | Bateau | Coût | Charge | Max canons | Max Unités | Vitesse | Resistance |
 | --------------- |---:|---:|---:|---:|---:|----:|
-| éclaireur       |  5B|  10|   5|  10|  10|  500|
-| transporteur    | 20B| 500|  50| 100|   1| 1500|
-| galion          | 20B|  50|  20| 100|  10| 1500|
+| éclaireur       |  5W|  10|   5|  10|  10|  500|
+| transporteur    | 20W| 500|  50| 100|   1| 1500|
+| galion          | 20W|  50|  20| 100|  10| 1500|
 
 | Munition | Coût | Attaque |
 | --------------- |----:|---:|
