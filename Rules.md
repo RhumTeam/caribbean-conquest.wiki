@@ -116,3 +116,5 @@
 
 ## règles:
 -une unité dans un batiment à un bonus (5/10?) en attaque défense?
+
+![](https://github.com/RhumTeam/caribbean-conquest/blob/master/Rules/rules-1.png)
