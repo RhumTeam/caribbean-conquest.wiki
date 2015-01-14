@@ -3,7 +3,7 @@
 - le classement est fait en fonction de la quantité d'or possédée
 
 ## Port:
-- Génère Bois (W) / Aliments (F) / Métal (M) / Or (O) 
+- Génère Bois (W) / Aliments (F) / Métal (M) / Or (G) 
 - La quantité d'or extractible est limitée
 - Les proportions de produit générées varient dans chaque port
 - Le port est possédé par un joueur unique
