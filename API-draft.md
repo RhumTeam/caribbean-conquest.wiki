@@ -52,7 +52,7 @@ estimateTimeToGo(pos)
 
 gotoPosition(pos)
 
-#attackShip(ship_id)
+?attackShip(ship_id)
 
 approachShip(ship_id)
 
